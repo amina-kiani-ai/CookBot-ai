@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#242326">
+  <meta name="description" content="Ask CookBot about ingredients, quantities, steps, and tips for Pakistani recipes.">
+  <title>CookBot AI Assistant — CookBot AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="recipes.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="chat">
+  <div id="site-header"></div>
+  <main class="chat-page wrap">
+    <div class="chat-intro">
+      <span class="eyebrow">YOUR PAKISTANI COOKING COMPANION</span>
+      <h1>A little help in the <em>kitchen.</em></h1>
+      <p>Ask about a dish, ingredients, cooking time, or how to make it.</p>
+    </div>
+    <section class="chat-panel" aria-label="CookBot recipe assistant">
+      <header class="chat-panel-head">
+        <span class="bot-avatar">✳</span>
+        <div><strong>CookBot AI</strong><small><span class="status-dot"></span> <span id="chat-data-status">Loading recipe data…</span></small></div>
+        <button class="clear-chat" id="clear-chat" type="button">Clear chat</button>
+      </header>
+      <div class="demo-notice"><span>ⓘ</span><span><strong>Recipe database assistant.</strong> Answers are based on the dishes and details in the local recipes.json file.</span></div>
+      <div class="chat-log" id="chat-log" aria-live="polite">
+        <div class="chat-bubble assistant"><span class="bubble-avatar">✳</span><div><p>Assalamu alaikum! Ask me about any Pakistani recipe in my collection.</p><small>COOKBOT · RECIPE ASSISTANT</small></div></div>
+      </div>
+      <div class="suggestion-area">
+        <span class="suggestion-label">TRY ASKING</span>
+        <div class="suggestion-list">
+          <button type="button" class="suggestion-chip">What are the ingredients in Chicken Biryani?</button>
+          <button type="button" class="suggestion-chip">How do I make Chicken Karahi?</button>
+          <button type="button" class="suggestion-chip">How long does Mutton Pulao take?</button>
+        </div>
+      </div>
+      <form class="chat-compose" id="chat-form">
+        <input id="chat-input" aria-label="Ask about a Pakistani recipe" maxlength="250" placeholder="Ask about a dish, ingredients, or cooking tips…">
+        <button class="send-button" type="submit" aria-label="Send message">↗</button>
+      </form>
+      <p class="chat-footnote">CookBot looks up answers in your local recipe collection.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
