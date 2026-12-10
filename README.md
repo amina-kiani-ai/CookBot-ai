@@ -45,18 +45,27 @@ Then open `http://localhost:8000` in a browser.
 
 Favorites are stored in browser `localStorage`. The chatbot uses the local sample recipe data; it does not connect to an external AI service.
 
-## Run the basic Flask backend
+Screenshots
 
-The backend currently provides two JSON status routes and is separate from the frontend:
+Home Page
 
-```powershell
-python -m pip install -r requirements.txt
-python backend/app.py
-```
+![CookBot AI Home Page](screenshots/home.png)
 
-- `http://127.0.0.1:5000/`
-- `http://127.0.0.1:5000/api/test`
+Explore Recipes
+
+![Explore Recipes](screenshots/explore.png)
+
+CookBot Chat
+
+![CookBot Chat](screenshots/chatbot.png)
+
+My Favorites
+
+![My Favorites](screenshots/favorites.png)
 
 ## Current scope
 
 This is a learning and portfolio project. It currently uses local sample data and browser storage; it does not include a database, user accounts, or a live AI integration.
+
+Author
+ Developed by Amina kiani
